@@ -21,21 +21,16 @@ Education
 
 Bachelor of Technology
 College: St. Mary's Engineering College
-
 Department: Computer Science Engineering
-
 Degree: B.Tech
-
 Status: Currently Pursuing
 
 My Projects
 
 Personal Portfolio
 A personal portfolio website created using HTML and CSS to showcase my skills and profile.
-
 C Programming
 Basic programming exercises using loops, arrays, functions and conditional statements.
-
 Python Programs
 Beginner Python programs focused on logic building and problem solving.
 
@@ -44,7 +39,6 @@ Contact Me
 Let's Connect!
 
 Email: jerripothulayashasri@gmail.com
-
 GitHub:https://github.com/jerripothulayashasri-jpg
 
 Feel free to contact me for collaboration and opportunities.
