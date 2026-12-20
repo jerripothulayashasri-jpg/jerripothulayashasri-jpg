@@ -1,45 +1,103 @@
-WELCOME TO MY PORTFOLIO
+# ✨ Yashasri | Developer Portfolio
 
-Hi, I'm J. Yashasri
-Computer Science Engineering Student
-I am passionate about programming, technology and learning new skills. I love exploring the world of coding and developing creative solutions.
+<p align="center">
+  <img src="https://img.shields.io/badge/Portfolio-Black%20%26%20Gold-f5c542?style=for-the-badge">
+  <img src="https://img.shields.io/badge/HTML5-Frontend-orange?style=for-the-badge&logo=html5">
+  <img src="https://img.shields.io/badge/CSS3-Design-blue?style=for-the-badge&logo=css3">
+  <img src="https://img.shields.io/badge/JavaScript-Interactive-yellow?style=for-the-badge&logo=javascript">
+</p>
 
-Discover More
-About Me
+## 👩‍💻 About Me
 
-Hello! I'm Yashasri
-I am a Computer Science Engineering student at St. Mary's Engineering College. I am interested in programming, web development and technology. I enjoy learning new programming languages, solving problems and improving my technical knowledge. My goal is to become a skilled software developer and build innovative applications.
+Hi! I'm **J. Yashasri**, an engineering student at
+**St. Mary's Engineering College**.
 
-My Technical Skills
+I am passionate about programming, web development,
+creative UI design and software engineering.
 
-C Programming
-Python
-HTML
-CSS
+My goal is to build meaningful applications and
+continuously improve my development skills.
 
-Education
+## 🚀 Portfolio Features
 
-Bachelor of Technology
-College: St. Mary's Engineering College
-Department: Computer Science Engineering
-Degree: B.Tech
-Status: Currently Pursuing
+- Premium black and gold theme
+- Modern developer landing page
+- App-style technology cards
+- Interactive project showcase
+- Font Awesome application icons
+- Responsive mobile and desktop layout
+- Smooth scrolling navigation
+- Scroll reveal animations
+- Personal profile and contact section
+- GitHub project links
 
-My Projects
+## 🛠️ Technologies Used
 
-Personal Portfolio
-A personal portfolio website created using HTML and CSS to showcase my skills and profile.
-C Programming
-Basic programming exercises using loops, arrays, functions and conditional statements.
-Python Programs
-Beginner Python programs focused on logic building and problem solving.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and animations |
+| JavaScript | Interactivity |
+| Font Awesome | Icons |
 
-Contact Me
+## 💻 My Skills
 
-Let's Connect!
+- C Programming
+- Python
+- HTML
+- CSS
 
-Email: jerripothulayashasri@gmail.com
+## 📱 Featured Projects
 
-GitHub:https://github.com/jerripothulayashasri-jpg
+| Project | Description |
+|---|---|
+| Smart Calculator | Interactive calculator |
+| Stopwatch | Time tracking application |
+| Digital Clock | Real-time clock |
+| Smart Study Planner | Study task management |
 
-Feel free to contact me for collaboration and opportunities.
+## 📂 Project Structure
+
+```text
+my-portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## ▶️ How to Run
+
+1. Clone this repository.
+
+```bash
+git clone https://github.com/YOUR_USERNAME/my-portfolio.git
+```
+
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+## 🌐 Live Portfolio
+
+Visit my portfolio:
+
+https://YOUR_USERNAME.github.io/my-portfolio/
+
+## 📬 Contact Me
+
+**Email:** jerripothulayashasri@gmail.com
+
+**GitHub:** https://github.com/jerripothulayashasri-jpg
+
+## 💖 Support
+
+If you like my portfolio, give this repository
+a ⭐ on GitHub!
+
+---
+
+<p align="center">
+  Designed & Developed with ❤️ by Yashasri
+</p>
